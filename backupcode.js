@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import TaskItem from './TaskItem';
+import React, { useState, useEffect } from 'react';
 import { DragDropContext, Droppable, Draggable } from 'react-beautiful-dnd';
 
 const Todo = () => {
@@ -505,8 +504,6 @@ export default Todo;
         </div> */}
 
 
-import React, { useEffect } from 'react';
-import { Draggable } from 'react-beautiful-dnd';
 
 const TaskItem = ({ task, listIndex, taskIndex, onDelete, onUpdate }) => {
   useEffect(() => {
@@ -546,4 +543,4 @@ const TaskItem = ({ task, listIndex, taskIndex, onDelete, onUpdate }) => {
   );
 };
 
-export default TaskItem;
+export { TaskItem };
